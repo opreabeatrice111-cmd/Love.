@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mă iubești?</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #ffcce6;
+            background-image: url('https://example.com/heart-pattern.png');
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            flex-direction: column;
+        }
+        .container {
+            text-align: center;
+            position: relative;
+        }
+        h1 {
+            color: #99004d;
+        }
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #yesButton {
+            background-color: #ff4da6;
+            color: white;
+            border: none;
+        }
+        #noButton {
+            background-color: #cccccc;
+            color: black;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Mă iubești?</h1>
+        <button id="yesButton">DA</button>
+        <button id="noButton">NU</button>
+    </div>
+    <script>
+        const yesButton = document.getElementById('yesButton');
+        const noButton = document.getElementById('noButton');
+        let yesSize = 16;
+
+        noButton.addEventListener('click', () => {
+            yesSize += 4;
+            yesButton.style.fontSize = yesSize + 'px';
+        });
+    </script>
+</body>
+</html>
